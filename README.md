@@ -12,11 +12,17 @@ Leaders decide where to spend the marketing budget based on which channels (sear
 - **Every channel was under-credited,** paid search by more than half
 - **Five tracking problems explain it,** and one fix (the chat tool) restores more than a quarter of the opportunities
 
-![The dashboard shows none of the $1.16M pipeline from in-app messages](charts/01_pipeline_missing_by_channel.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/01_pipeline_missing_by_channel_dark.png">
+  <img alt="The dashboard shows none of the $1.16M pipeline from in-app messages" src="charts/01_pipeline_missing_by_channel.png">
+</picture>
 
 **How to read it:** each bar is the share of a channel's sales opportunities that the dashboard failed to show. In-app messages are missing completely (100%).
 
-![Root causes](charts/02_root_causes.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/02_root_causes_dark.png">
+  <img alt="Root causes" src="charts/02_root_causes.png">
+</picture>
 
 ## What I'd do
 

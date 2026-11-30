@@ -18,10 +18,11 @@ SRC = "Synthetic B2B SaaS funnel, six months; audit SQL in sql/"
 r = pd.read_csv(RES / "reconciliation_by_channel.csv")
 r = r[~r["channel"].isin(["Direct", "Unresolved"])].sort_values("share_of_pipeline_missing", ascending=False)
 fig, ax = b.chart(height=4.6, label_in=1.3)
-b.hbar(ax, r.channel.tolist(), (r.share_of_pipeline_missing * 100).tolist(), {0}, lambda v: f"{v:.0f}%", HL)
+b.hbar(ax, r.channel.tolist(), (r.share_of_pipeline_missing * 100).tolist(), {0}, lambda v: f"{v:.0f}%", HL, room=0.45)
 b.titles(fig, "The dashboard shows none of the $1.16M pipeline from in-app messages",
          "Share of each channel's sales pipeline missing from the marketing dashboard")
 b.credit(fig, SRC)
+b.note_after(ax, "100%", "every in-app deal is invisible")
 b.save(fig, OUT / "01_pipeline_missing_by_channel.png")
 
 # Chart 2: where the misattributed pipeline comes from
