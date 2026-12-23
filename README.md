@@ -1,16 +1,16 @@
 # Funnel and Attribution Audit: Where Is the Marketing Data Lying to Us?
 
-**In one line:** the marketing dashboard credited only 38% of sales opportunities to the right channel, and one channel worth $1.16M showed as zero.
+**In one line:** the marketing dashboard gave credit to the right channel for only 38% of sales opportunities. One channel that brought in $1.16M showed up as zero.
 
-Leaders decide where to spend the marketing budget based on which channels (search ads, email, social, and so on) bring in sales opportunities. I audited six months of made-up data for a fictional software company. **Can leaders trust those numbers?** The data has five common tracking problems hidden in it, and the audit had to find each one from the data alone.
+Leaders look at which channels bring in sales opportunities (search ads, email, social and so on) and decide where to spend from there. So the numbers need to be right. I went through six months of made-up data for a made-up software company to answer one question: **can leaders trust this dashboard?** The data has five common tracking problems hidden in it, and I had to find each one from the data alone.
 
 ## What I found
 
 - **Only 38% of the $6.30M in sales opportunities was credited to the right channel**
-- **In-app messages drove $1.16M but the dashboard showed $0.** A team looking at the dashboard would likely have cut its second-best channel
-- **"Direct" looked almost 5 times bigger than it was,** because a chat tool filed its leads there
-- **Every channel was under-credited,** paid search by more than half
-- **Five tracking problems explain it,** and one fix (the chat tool) restores more than a quarter of the opportunities
+- **In-app messages brought in $1.16M, and the dashboard showed $0.** Anyone going by the dashboard would probably have cut their second-best channel
+- **"Direct" looked almost 5 times bigger than it was,** because a chat tool was filing its leads there
+- **Every channel got less credit than it earned.** Paid search was short by more than half
+- **It all comes down to five tracking problems.** Fixing just one of them, the chat tool, brings back more than a quarter of the opportunities
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/01_pipeline_missing_by_channel_dark.png">
@@ -26,10 +26,10 @@ Leaders decide where to spend the marketing budget based on which channels (sear
 
 ## What I'd do
 
-1. Fix the chat tool first: pass the campaign details into its lead records
-2. Stop lead routing from overwriting where a lead came from
-3. Add the missing source field to one form, remove duplicate leads and filter bot traffic
-4. Until then, label leads with no known source as "Unresolved" instead of guessing
+1. Start with the chat tool, and have it pass the campaign details into its lead records
+2. Stop lead routing from writing over where a lead first came from
+3. Add the missing source field to that one form, remove duplicate leads and filter out bots
+4. Until that's done, label leads with no known source as "Unresolved" so nobody has to guess
 
 ## Words used here
 
